@@ -1,0 +1,15 @@
+# REACT — Make Sound Visible
+
+> Audio-reactive 3D visualizer and motion design studio by Teja Priyan featuring real-time WebGL2 procedural shaders, live audio frequency analysis, custom typography, and 4K video export.
+
+## Live URLs
+- [REACT Audio Visualizer](https://reactsound.vercel.app/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/REACT)
+
+## Core Features
+- Real-time FFT microphone & audio-file frequency analysis driving procedural WebGL2/Canvas visualizers
+- Dynamic particles, kinetic typography, and high-resolution video capture
+- Builds both a hosted web app and a self-contained single-file `REACT.html`
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
